@@ -7,6 +7,13 @@ import { Reveal } from "./Reveal";
 
 const entries = [
   {
+    date: "May 2025 – Present",
+    title: "Pure Asset Group",
+    role: "Manager",
+    detail:
+      "Lead SMB financing deals at pureassetgrp.com: structure asset-backed loans, term loans, revenue-based financing, and working-capital lines from $50K to $5M+, then match clients to 60+ lender institutions. Own lender matching, offer comparison, underwriting narrative, and closing support so deals clear in days instead of stalling in a black hole.",
+  },
+  {
     date: "Present",
     title: "Evergreen Solutions FL",
     role: "Founder & CEO",
@@ -28,11 +35,11 @@ const entries = [
       "Built Cashflow Verdict (cashflowverdict.com): statement intelligence for MCA underwriting. Brokers, funders, ISOs, and lenders drop bank or credit-union PDFs and get paper grade, revenue scrub, stacking, holdback, and recurring-debit flags in minutes, without another spreadsheet.",
   },
   {
-    date: "Present",
+    date: "Aug 2023 – May 2025",
     title: "Parkview Advance Financial Services",
     role: "Funding Specialist",
     detail:
-      "Helps businessowners figure out what they actually need, whether that’s SBA, equipment financing, a line of credit, asset-based lending, or receivables funding, then walk them through the application with our lender partners. Day to day: 30+ active files, compliance paperwork, pipeline tracking in Excel, and turning lender jargon into plain English.",
+      "Helped businessowners figure out what they actually need, whether that’s SBA, equipment financing, a line of credit, asset-based lending, or receivables funding, then walked them through the application with our lender partners. Day to day: 30+ active files, compliance paperwork, pipeline tracking in Excel, and turning lender jargon into plain English.",
   },
   {
     date: "June 2022 – June 2023",

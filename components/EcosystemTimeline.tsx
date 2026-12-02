@@ -7,7 +7,7 @@ import { Reveal } from "./Reveal";
 
 const entries = [
   {
-    date: "May 2025 – Present",
+    date: "Present",
     title: "Pure Asset Group",
     role: "Manager",
     detail:

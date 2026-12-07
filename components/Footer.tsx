@@ -64,14 +64,26 @@ export default function Footer() {
 
             <FooterColumn title="On this page">
               <nav aria-label="Footer navigation" className="flex flex-col gap-2.5">
-                <a className={`w-fit text-xs font-medium tracking-[0.12em] ${linkClass}`} href="#about">
+                <a className={`w-fit text-xs font-medium tracking-[0.12em] ${linkClass}`} href="/#about">
                   About
                 </a>
-                <a className={`w-fit text-xs font-medium tracking-[0.12em] ${linkClass}`} href="#work">
+                <a className={`w-fit text-xs font-medium tracking-[0.12em] ${linkClass}`} href="/#work">
                   Work
                 </a>
-                <a className={`w-fit text-xs font-medium tracking-[0.12em] ${linkClass}`} href="#home">
+                <a className={`w-fit text-xs font-medium tracking-[0.12em] ${linkClass}`} href="/">
                   Top
+                </a>
+                <a
+                  className={`w-fit text-xs font-medium tracking-[0.12em] ${linkClass}`}
+                  href="/privacy-policy"
+                >
+                  Privacy Policy
+                </a>
+                <a
+                  className={`w-fit text-xs font-medium tracking-[0.12em] ${linkClass}`}
+                  href="/terms-of-use"
+                >
+                  Terms of Use
                 </a>
               </nav>
             </FooterColumn>
@@ -111,7 +123,14 @@ export default function Footer() {
           </div>
 
           <p className="mx-auto mt-12 max-w-6xl border-t border-[color:color-mix(in_srgb,var(--color-sand)_10%,transparent)] pt-8 text-center text-xs text-[color:color-mix(in_srgb,var(--color-sand)_40%,transparent)]">
-            © {new Date().getFullYear()} Coleman Crozier
+            © {new Date().getFullYear()} Coleman Crozier ·{" "}
+            <a href="/privacy-policy" className="underline underline-offset-2 transition hover:text-[var(--color-shell)]">
+              Privacy Policy
+            </a>{" "}
+            ·{" "}
+            <a href="/terms-of-use" className="underline underline-offset-2 transition hover:text-[var(--color-shell)]">
+              Terms of Use
+            </a>
           </p>
         </Reveal>
       </div>
